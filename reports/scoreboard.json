@@ -2,7 +2,7 @@
   "round": 2,
   "title": "Bot Arena \u2014 live fleet",
   "start_date": "2026-09-24",
-  "asof_et": "2026-11-30T17:15:41.490544-05:00",
+  "asof_et": "2026-12-01T04:55:21.713887-05:00",
   "competitors": [
     {
       "slug": "talon",
@@ -12,8 +12,8 @@
       "total_return_pct": -7.94,
       "day_pl_pct": 0.0,
       "max_drawdown_pct": -14.61,
-      "sharpe_daily_ann": -3.4,
-      "trading_days": 68,
+      "sharpe_daily_ann": -3.37,
+      "trading_days": 69,
       "open_positions": [],
       "kill_switch": null
     },
@@ -25,8 +25,8 @@
       "total_return_pct": -5.24,
       "day_pl_pct": -0.0,
       "max_drawdown_pct": -6.54,
-      "sharpe_daily_ann": -2.15,
-      "trading_days": 68,
+      "sharpe_daily_ann": -2.14,
+      "trading_days": 69,
       "open_positions": [
         "BTCUSD"
       ],
@@ -49,13 +49,13 @@
     {
       "slug": "glider",
       "label": "GLIDER",
-      "equity": 5029.25,
+      "equity": 5032.67,
       "cash": 52.66,
-      "total_return_pct": 0.58,
-      "day_pl_pct": -0.35,
+      "total_return_pct": 0.65,
+      "day_pl_pct": 0.06,
       "max_drawdown_pct": -5.54,
-      "sharpe_daily_ann": 0.12,
-      "trading_days": 68,
+      "sharpe_daily_ann": 0.14,
+      "trading_days": 69,
       "open_positions": [
         "AAPL",
         "ABBV",
@@ -69,13 +69,13 @@
     {
       "slug": "steward",
       "label": "STEWARD",
-      "equity": 4577.07,
+      "equity": 4575.41,
       "cash": 1820.9,
-      "total_return_pct": -8.46,
-      "day_pl_pct": -0.18,
+      "total_return_pct": -8.49,
+      "day_pl_pct": -0.05,
       "max_drawdown_pct": -11.08,
-      "sharpe_daily_ann": -3.12,
-      "trading_days": 68,
+      "sharpe_daily_ann": -3.11,
+      "trading_days": 69,
       "open_positions": [
         "GLD",
         "IEF",
