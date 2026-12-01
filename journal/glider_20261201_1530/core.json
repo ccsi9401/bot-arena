@@ -1,0 +1,21 @@
+{
+  "plan": {
+    "symbol": "SPY",
+    "mode": "always",
+    "want": true,
+    "kill": false,
+    "regime_ok": true,
+    "equity": 4993.88,
+    "current": 1174.82,
+    "target": 1177.54,
+    "overlay_mv": 3766.4,
+    "pending_buys": 0,
+    "approved_buys": 0,
+    "buffer": 49.94,
+    "action": "hold",
+    "notional": 0.0
+  },
+  "orders": [],
+  "dry_run": false,
+  "_written_et": "2026-12-01T15:30:44.743887-05:00"
+}
