@@ -22,17 +22,17 @@
     {
       "check": "sharpe_vs_buy_hold",
       "pass": true,
-      "detail": "pawl_core Sharpe 0.987 vs buy-hold BTC 0.378"
+      "detail": "pawl_core Sharpe 0.987 vs buy-hold BTC 0.343"
     },
     {
       "check": "drawdown_vs_buy_hold",
       "pass": true,
-      "detail": "pawl_core max DD -0.1514 vs buy-hold BTC -0.7276"
+      "detail": "pawl_core max DD -0.1514 vs buy-hold BTC -0.6699"
     },
     {
       "check": "sharpe_vs_blend",
       "pass": true,
-      "detail": "pawl_core Sharpe 0.987 vs rebalanced blend 0.305 (BTC/USD 70%, ETH/USD 30%)"
+      "detail": "pawl_core Sharpe 0.987 vs rebalanced blend 0.261 (BTC/USD 70%, ETH/USD 30%)"
     },
     {
       "check": "drawdown_limit",
@@ -107,51 +107,51 @@
       "days": 1594
     },
     "bh_btc": {
-      "total_return": 0.3645,
-      "cagr": 0.065,
-      "max_drawdown": -0.7276,
-      "vol_annual": 0.5075,
-      "sharpe": 0.378,
-      "sortino": 0.533,
-      "calmar": 0.089,
+      "total_return": 0.2542,
+      "cagr": 0.047,
+      "max_drawdown": -0.6699,
+      "vol_annual": 0.5048,
+      "sharpe": 0.343,
+      "sortino": 0.487,
+      "calmar": 0.07,
       "trades": 1,
       "fees_paid": 35.0,
       "days": 1800
     },
     "bh_5050": {
-      "total_return": -0.0535,
-      "cagr": -0.0111,
-      "max_drawdown": -0.7431,
-      "vol_annual": 0.5487,
-      "sharpe": 0.255,
-      "sortino": 0.355,
-      "calmar": -0.015,
+      "total_return": -0.1538,
+      "cagr": -0.0333,
+      "max_drawdown": -0.6892,
+      "vol_annual": 0.5448,
+      "sharpe": 0.211,
+      "sortino": 0.294,
+      "calmar": -0.048,
       "trades": 2,
       "fees_paid": 35.0,
       "days": 1800
     },
     "btc_regime": {
-      "total_return": 2.0263,
-      "cagr": 0.2518,
+      "total_return": 1.7513,
+      "cagr": 0.2278,
       "max_drawdown": -0.3344,
-      "vol_annual": 0.3325,
-      "sharpe": 0.841,
-      "sortino": 0.968,
-      "calmar": 0.753,
-      "trades": 33,
-      "fees_paid": 1155.0,
+      "vol_annual": 0.3347,
+      "sharpe": 0.779,
+      "sortino": 0.9,
+      "calmar": 0.681,
+      "trades": 34,
+      "fees_paid": 1190.0,
       "days": 1800
     },
     "blend": {
-      "total_return": 0.0983,
-      "cagr": 0.0192,
-      "max_drawdown": -0.7305,
-      "vol_annual": 0.5389,
-      "sharpe": 0.305,
-      "sortino": 0.428,
-      "calmar": 0.026,
+      "total_return": -0.0216,
+      "cagr": -0.0044,
+      "max_drawdown": -0.6754,
+      "vol_annual": 0.5374,
+      "sharpe": 0.261,
+      "sortino": 0.367,
+      "calmar": -0.007,
       "trades": 129,
-      "fees_paid": 110.37,
+      "fees_paid": 123.59,
       "days": 1800
     }
   },
@@ -164,5 +164,5 @@
     "Fills are modelled at next-bar open with taker fees; real slippage on thin alt pairs will be worse.",
     "Crypto history is short and dominated by two bull cycles. A 4-year window is not a lot of regimes."
   ],
-  "generated_at": "2026-11-02T02:43:20.597226+00:00"
+  "generated_at": "2026-12-02T18:28:25.516319+00:00"
 }
