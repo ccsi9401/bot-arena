@@ -1,0 +1,10 @@
+{
+  "drift": [
+    "ledger had KO but broker shows flat \u2014 removed",
+    "ledger had AAPL but broker shows flat \u2014 removed",
+    "ledger had XOM but broker shows flat \u2014 removed",
+    "ledger had XLV but broker shows flat \u2014 removed",
+    "ledger had ABBV but broker shows flat \u2014 removed"
+  ],
+  "_written_et": "2026-12-03T15:15:51.082481-05:00"
+}

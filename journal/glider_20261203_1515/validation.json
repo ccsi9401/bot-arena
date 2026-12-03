@@ -1,0 +1,96 @@
+{
+  "approved": [],
+  "rejected": [
+    {
+      "action": "buy",
+      "symbol": "ACN",
+      "entry_limit": 248.04,
+      "stop": 217.29,
+      "target": 489.61,
+      "score": 0.3019820453812102,
+      "reasoning": "Uptrend (50>200 SMA, 14.2% off 52wk high), pullback trigger RSI2=84.0 / EMA20 touch. Stop 3.0xATR=10.09 below close 247.54; exit_mode=trail.",
+      "checks": {
+        "uptrend": true,
+        "near_high": true,
+        "pullback": true
+      },
+      "reject_reason": "entries halted: KILL SWITCH TRIPPED: drawdown 98.98% from peak 5169"
+    },
+    {
+      "action": "buy",
+      "symbol": "LLY",
+      "entry_limit": 1391.86,
+      "stop": 1269.51,
+      "target": 2345.71,
+      "score": 0.22668814225673903,
+      "reasoning": "Uptrend (50>200 SMA, 3.9% off 52wk high), pullback trigger RSI2=39.5 / EMA20 touch. Stop 3.0xATR=39.86 below close 1389.09; exit_mode=trail.",
+      "checks": {
+        "uptrend": true,
+        "near_high": true,
+        "pullback": true
+      },
+      "reject_reason": "entries halted: KILL SWITCH TRIPPED: drawdown 98.98% from peak 5169"
+    },
+    {
+      "action": "buy",
+      "symbol": "BRK.B",
+      "entry_limit": 574.35,
+      "stop": 547.84,
+      "target": 776.11,
+      "score": 0.13372091873325492,
+      "reasoning": "Uptrend (50>200 SMA, 3.3% off 52wk high), pullback trigger RSI2=26.3 / EMA20 touch. Stop 3.0xATR=8.45 below close 573.20; exit_mode=trail.",
+      "checks": {
+        "uptrend": true,
+        "near_high": true,
+        "pullback": true
+      },
+      "reject_reason": "entries halted: KILL SWITCH TRIPPED: drawdown 98.98% from peak 5169"
+    },
+    {
+      "action": "buy",
+      "symbol": "MRK",
+      "entry_limit": 143.01,
+      "stop": 130.39,
+      "target": 241.4,
+      "score": 0.09736626713625596,
+      "reasoning": "Uptrend (50>200 SMA, 8.8% off 52wk high), pullback trigger RSI2=78.3 / EMA20 touch. Stop 3.0xATR=4.11 below close 142.72; exit_mode=trail.",
+      "checks": {
+        "uptrend": true,
+        "near_high": true,
+        "pullback": true
+      },
+      "reject_reason": "entries halted: KILL SWITCH TRIPPED: drawdown 98.98% from peak 5169"
+    },
+    {
+      "action": "buy",
+      "symbol": "TXN",
+      "entry_limit": 294.7,
+      "stop": 248.08,
+      "target": 662.39,
+      "score": 0.09446518556723,
+      "reasoning": "Uptrend (50>200 SMA, 11.5% off 52wk high), pullback trigger RSI2=70.4 / EMA20 touch. Stop 3.0xATR=15.34 below close 294.12; exit_mode=trail.",
+      "checks": {
+        "uptrend": true,
+        "near_high": true,
+        "pullback": true
+      },
+      "reject_reason": "entries halted: KILL SWITCH TRIPPED: drawdown 98.98% from peak 5169"
+    }
+  ],
+  "halts": [
+    "KILL SWITCH TRIPPED: drawdown 98.98% from peak 5169"
+  ],
+  "account_snapshot": {
+    "equity": 52.66,
+    "cash": 52.66,
+    "last_equity": 5018.5136355794,
+    "buying_power": 210.64,
+    "status": "AccountStatus.ACTIVE",
+    "core_value": 0.0,
+    "gross_after": 0,
+    "drawdown_pct": 98.98,
+    "drawdown_basis": "peak 5169",
+    "day_pl_pct": -98.95
+  },
+  "_written_et": "2026-12-03T15:15:52.180154-05:00"
+}
