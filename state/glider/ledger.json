@@ -1,1 +1,27 @@
-{}
+{
+  "AAPL": {
+    "entry": 316.02,
+    "stop": null,
+    "opened": "2026-12-03"
+  },
+  "ABBV": {
+    "entry": 293.46,
+    "stop": null,
+    "opened": "2026-12-03"
+  },
+  "KO": {
+    "entry": 88.776,
+    "stop": null,
+    "opened": "2026-12-03"
+  },
+  "XLV": {
+    "entry": 170.7,
+    "stop": null,
+    "opened": "2026-12-03"
+  },
+  "XOM": {
+    "entry": 160.2,
+    "stop": null,
+    "opened": "2026-12-03"
+  }
+}

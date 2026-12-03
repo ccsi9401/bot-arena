@@ -1,0 +1,45 @@
+{
+  "approved": [
+    {
+      "action": "raise_stop",
+      "symbol": "AAPL",
+      "new_stop": 320.39,
+      "reasoning": "trail 3.5xATR=7.31 below close 345.98."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "KO",
+      "new_stop": 88.87,
+      "reasoning": "trail 3.5xATR=1.71 below close 94.84."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "XLV",
+      "new_stop": 170.24,
+      "reasoning": "trail 3.5xATR=3.46 below close 182.35."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "XOM",
+      "new_stop": 148.93,
+      "reasoning": "trail 3.5xATR=3.58 below close 161.46."
+    }
+  ],
+  "rejected": [],
+  "halts": [
+    "kill switch previously tripped"
+  ],
+  "account_snapshot": {
+    "equity": 4997.66,
+    "cash": 52.66,
+    "last_equity": 5018.5136355794,
+    "buying_power": 14056.63,
+    "status": "AccountStatus.ACTIVE",
+    "core_value": 1174.075232,
+    "gross_after": 3770.92,
+    "drawdown_pct": 3.31,
+    "drawdown_basis": "peak 5169",
+    "day_pl_pct": -0.42
+  },
+  "_written_et": "2026-12-03T15:30:43.005794-05:00"
+}
