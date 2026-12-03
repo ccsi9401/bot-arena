@@ -1096,3 +1096,9 @@
 {"ts": "2026-12-02T21:45:51.480115+00:00", "event": "cycle_start", "gate": "gate passed 0d ago, live arm = pawl_core", "mode": "paper"}
 {"ts": "2026-12-02T21:45:51.517148+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-02T21:45:52.169094+00:00", "event": "risk", "note": "stale data: BTC/USD: last bar 2026-12-01 is 21.8h past close; ETH/USD: last bar 2026-12-01 is 21.8h past close"}
+{"ts": "2026-12-03T00:43:00.637359+00:00", "event": "cycle_start", "gate": "gate passed 0d ago, live arm = pawl_core", "mode": "paper"}
+{"ts": "2026-12-03T00:43:00.694556+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-03T00:43:00.943003+00:00", "event": "decision", "regime_on": false, "targets": {}, "exits": ["BTC/USD"]}
+{"ts": "2026-12-03T00:43:00.943117+00:00", "event": "reason", "symbol": "BTC/USD", "why": "regime off: anchor below its long-term trend"}
+{"ts": "2026-12-03T00:43:01.061704+00:00", "event": "floor_place_failed", "symbol": "BTC/USD", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}", "note": "position is running WITHOUT a resting floor; ratchet loop is the only protection"}
+{"ts": "2026-12-03T00:43:01.062145+00:00", "event": "cycle_done", "equity": 947.58, "positions": 1, "failures": 0}
