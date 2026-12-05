@@ -1127,3 +1127,5 @@
 {"ts": "2026-12-05T10:55:51.133662+00:00", "event": "cycle_already_done", "date": "2026-12-05", "note": "one daily cycle per UTC day; the retry clock found it done"}
 {"ts": "2026-12-05T13:12:45.848808+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-05T13:12:46.432515+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
+{"ts": "2026-12-05T22:41:03.995181+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-05T22:41:04.388544+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
