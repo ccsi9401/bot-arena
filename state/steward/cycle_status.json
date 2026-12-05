@@ -5,7 +5,7 @@
   "days_since_anchor": 0,
   "last_cycle_date_et": "2026-12-04",
   "last_cycle_run_id": "steward_20261204_1500",
-  "checked_et": "2026-12-04T20:39:14.028231-05:00",
-  "requested_mode": "auto",
+  "checked_et": "2026-12-04T22:04:36.273353-05:00",
+  "requested_mode": "pulse",
   "resolved_mode": "pulse"
 }
