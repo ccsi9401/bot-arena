@@ -1,0 +1,40 @@
+{
+  "intents": [
+    {
+      "action": "raise_stop",
+      "symbol": "AAPL",
+      "new_stop": 328.08,
+      "reasoning": "+1.0R reached (close 352.97); stop \u2192 breakeven; trail 3.5xATR=7.11 below close 352.97."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "ABBV",
+      "new_stop": 268.67,
+      "reasoning": "trail 3.5xATR=6.19 below close 290.35."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "KO",
+      "new_stop": 91.33,
+      "reasoning": "trail 3.5xATR=1.60 below close 96.93."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "XLV",
+      "new_stop": 174.22,
+      "reasoning": "trail 3.5xATR=3.22 below close 185.50."
+    },
+    {
+      "action": "raise_stop",
+      "symbol": "XOM",
+      "new_stop": 151.75,
+      "reasoning": "trail 3.5xATR=3.28 below close 163.23."
+    }
+  ],
+  "notes": [
+    "Regime gate CLOSED: SPY below 200SMA \u2014 no new entries."
+  ],
+  "regime_ok": false,
+  "candidates_considered": 0,
+  "_written_et": "2026-12-08T15:30:40.684430-05:00"
+}
