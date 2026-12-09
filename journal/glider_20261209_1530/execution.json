@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "ok": false,
+      "error": "no open stop order found",
+      "action": "raise_stop",
+      "symbol": "AAPL"
+    },
+    {
+      "ok": false,
+      "error": "no open stop order found",
+      "action": "raise_stop",
+      "symbol": "ABBV"
+    },
+    {
+      "ok": false,
+      "error": "no open stop order found",
+      "action": "raise_stop",
+      "symbol": "KO"
+    },
+    {
+      "ok": false,
+      "error": "no open stop order found",
+      "action": "raise_stop",
+      "symbol": "XLV"
+    },
+    {
+      "ok": false,
+      "error": "no open stop order found",
+      "action": "raise_stop",
+      "symbol": "XOM"
+    }
+  ],
+  "placed": 0,
+  "failed": 5,
+  "_written_et": "2026-12-09T15:30:45.767455-05:00"
+}
