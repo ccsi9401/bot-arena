@@ -1,0 +1,31 @@
+{
+  "plan": {
+    "symbol": "SPY",
+    "mode": "always",
+    "want": false,
+    "kill": true,
+    "regime_ok": false,
+    "equity": 4894.64,
+    "current": 1121.67,
+    "target": 0.0,
+    "overlay_mv": 3720.31,
+    "pending_buys": 0,
+    "approved_buys": 0,
+    "buffer": 48.95,
+    "action": "sell",
+    "notional": 1121.67
+  },
+  "orders": [
+    {
+      "action": "sell",
+      "symbol": "SPY",
+      "notional": 1121.67,
+      "filled": false,
+      "ok": false,
+      "error": "TypeError: TradingClient.close_position() got an unexpected keyword argument 'cancel_orders'"
+    }
+  ],
+  "dry_run": false,
+  "note": "sell unfilled - 0 entries skipped",
+  "_written_et": "2026-12-11T15:30:39.813689-05:00"
+}
