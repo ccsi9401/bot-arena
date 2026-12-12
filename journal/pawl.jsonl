@@ -1185,3 +1185,5 @@
 {"ts": "2026-12-11T18:24:06.721034+00:00", "event": "cycle_start", "gate": "gate passed 8d ago, live arm = pawl_core", "mode": "paper"}
 {"ts": "2026-12-11T18:24:06.779054+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-11T18:24:07.280762+00:00", "event": "risk", "note": "stale data: ETH/USD: last bar 2026-12-10 is 18.4h past close; BTC/USD: last bar 2026-12-10 is 18.4h past close"}
+{"ts": "2026-12-12T01:25:49.886236+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-12T01:25:50.520909+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
