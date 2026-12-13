@@ -2,7 +2,7 @@
   "round": 2,
   "title": "Bot Arena \u2014 live fleet",
   "start_date": "2026-09-24",
-  "asof_et": "2026-12-12T06:02:05.466984-05:00",
+  "asof_et": "2026-12-13T04:05:58.533905-05:00",
   "competitors": [
     {
       "slug": "talon",
@@ -12,8 +12,8 @@
       "total_return_pct": -7.94,
       "day_pl_pct": 0.0,
       "max_drawdown_pct": -14.61,
-      "sharpe_daily_ann": -3.12,
-      "trading_days": 80,
+      "sharpe_daily_ann": -3.1,
+      "trading_days": 81,
       "open_positions": [],
       "kill_switch": null
     },
@@ -25,8 +25,8 @@
       "total_return_pct": -5.24,
       "day_pl_pct": -0.0,
       "max_drawdown_pct": -6.54,
-      "sharpe_daily_ann": -1.98,
-      "trading_days": 80,
+      "sharpe_daily_ann": -1.97,
+      "trading_days": 81,
       "open_positions": [
         "BTCUSD"
       ],
@@ -54,8 +54,8 @@
       "total_return_pct": -2.37,
       "day_pl_pct": 0.0,
       "max_drawdown_pct": -5.94,
-      "sharpe_daily_ann": -0.79,
-      "trading_days": 80,
+      "sharpe_daily_ann": -0.78,
+      "trading_days": 81,
       "open_positions": [
         "AAPL",
         "ABBV",
@@ -74,8 +74,8 @@
       "total_return_pct": -7.96,
       "day_pl_pct": 0.0,
       "max_drawdown_pct": -11.08,
-      "sharpe_daily_ann": -2.64,
-      "trading_days": 80,
+      "sharpe_daily_ann": -2.62,
+      "trading_days": 81,
       "open_positions": [
         "GLD",
         "IEF",
