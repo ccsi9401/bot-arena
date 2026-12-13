@@ -1197,3 +1197,6 @@
 {"ts": "2026-12-12T19:31:01.835183+00:00", "event": "fatal_broker_error", "error": "GET https://paper-api.alpaca.markets/v2/positions failed after retries: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/positions (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x71f4e61a1010>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))"}
 {"ts": "2026-12-13T08:30:16.769212+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-13T08:30:17.147922+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
+{"ts": "2026-12-13T13:38:57.334485+00:00", "event": "cycle_start", "gate": "gate passed 10d ago, live arm = pawl_core", "mode": "paper"}
+{"ts": "2026-12-13T13:38:57.378608+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-13T13:38:58.334291+00:00", "event": "risk", "note": "stale data: ETH/USD: last bar 2026-12-12 is 13.6h past close; BTC/USD: last bar 2026-12-12 is 13.6h past close"}
