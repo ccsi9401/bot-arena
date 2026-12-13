@@ -1200,3 +1200,6 @@
 {"ts": "2026-12-13T13:38:57.334485+00:00", "event": "cycle_start", "gate": "gate passed 10d ago, live arm = pawl_core", "mode": "paper"}
 {"ts": "2026-12-13T13:38:57.378608+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-13T13:38:58.334291+00:00", "event": "risk", "note": "stale data: ETH/USD: last bar 2026-12-12 is 13.6h past close; BTC/USD: last bar 2026-12-12 is 13.6h past close"}
+{"ts": "2026-12-13T16:14:11.033202+00:00", "event": "cycle_start", "gate": "gate passed 10d ago, live arm = pawl_core", "mode": "paper"}
+{"ts": "2026-12-13T16:14:11.072723+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-13T16:14:11.387565+00:00", "event": "risk", "note": "stale data: ETH/USD: last bar 2026-12-12 is 16.2h past close; BTC/USD: last bar 2026-12-12 is 16.2h past close"}
