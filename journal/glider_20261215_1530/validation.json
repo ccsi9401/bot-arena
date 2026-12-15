@@ -1,0 +1,46 @@
+{
+  "approved": [
+    {
+      "action": "close",
+      "symbol": "AAPL",
+      "reasoning": "Time stop: held 12d \u2265 10d."
+    },
+    {
+      "action": "close",
+      "symbol": "ABBV",
+      "reasoning": "Time stop: held 12d \u2265 10d."
+    },
+    {
+      "action": "close",
+      "symbol": "KO",
+      "reasoning": "Time stop: held 12d \u2265 10d."
+    },
+    {
+      "action": "close",
+      "symbol": "XLV",
+      "reasoning": "Time stop: held 12d \u2265 10d."
+    },
+    {
+      "action": "close",
+      "symbol": "XOM",
+      "reasoning": "Time stop: held 12d \u2265 10d."
+    }
+  ],
+  "rejected": [],
+  "halts": [
+    "kill switch previously tripped"
+  ],
+  "account_snapshot": {
+    "equity": 4783.52,
+    "cash": 52.66,
+    "last_equity": 4830.8465009097,
+    "buying_power": 13457.04,
+    "status": "AccountStatus.ACTIVE",
+    "core_value": 1100.956781,
+    "gross_after": 3629.9,
+    "drawdown_pct": 7.46,
+    "drawdown_basis": "peak 5169",
+    "day_pl_pct": -0.98
+  },
+  "_written_et": "2026-12-15T15:30:44.358905-05:00"
+}
