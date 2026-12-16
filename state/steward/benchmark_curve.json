@@ -1114,5 +1114,11 @@
     "equity": 4497.37,
     "cash": 0,
     "note": "spy shadow"
+  },
+  {
+    "ts_et": "2026-12-16T17:45:42.676382-05:00",
+    "equity": 4541.47,
+    "cash": 0,
+    "note": "spy shadow"
   }
 ]
