@@ -2,7 +2,7 @@
   "round": 2,
   "title": "Bot Arena \u2014 live fleet",
   "start_date": "2026-09-24",
-  "asof_et": "2026-12-16T04:29:47.515111-05:00",
+  "asof_et": "2026-12-16T17:15:45.359998-05:00",
   "competitors": [
     {
       "slug": "talon",
@@ -49,12 +49,12 @@
     {
       "slug": "glider",
       "label": "GLIDER",
-      "equity": 4773.24,
+      "equity": 4783.73,
       "cash": 52.66,
-      "total_return_pct": -4.54,
-      "day_pl_pct": 0.22,
+      "total_return_pct": -4.33,
+      "day_pl_pct": 0.44,
       "max_drawdown_pct": -8.19,
-      "sharpe_daily_ann": -1.37,
+      "sharpe_daily_ann": -1.3,
       "trading_days": 84,
       "open_positions": [
         "AAPL",
@@ -69,12 +69,12 @@
     {
       "slug": "steward",
       "label": "STEWARD",
-      "equity": 4639.23,
+      "equity": 4586.12,
       "cash": 1820.9,
-      "total_return_pct": -7.22,
-      "day_pl_pct": 0.8,
+      "total_return_pct": -8.28,
+      "day_pl_pct": -0.36,
       "max_drawdown_pct": -11.08,
-      "sharpe_daily_ann": -2.31,
+      "sharpe_daily_ann": -2.67,
       "trading_days": 84,
       "open_positions": [
         "GLD",
