@@ -1,9 +1,9 @@
-# STEWARD — 2026-12-18 19:53 ET
+# STEWARD — 2026-12-21 10:45 ET
 
-Equity: $4,575
-SPY shadow: $4,744
+Equity: $4,562
+SPY shadow: $4,773
 Regime: RISK-OFF
-Last cycle: 2026-12-11
+Last cycle: 2026-12-21
 
 - Regime: RISK-OFF — SPY below its 200-day SMA.
 - Defensive ballast: 60% split across GLD, IEF, SHY — always on.
