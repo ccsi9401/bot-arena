@@ -1295,3 +1295,9 @@
 {"ts": "2026-12-21T11:41:56.870352+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
 {"ts": "2026-12-21T21:00:29.650060+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-21T21:00:29.807776+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
+{"ts": "2026-12-22T06:52:31.189881+00:00", "event": "cycle_start", "gate": "gate passed 19d ago, live arm = pawl_core", "mode": "paper"}
+{"ts": "2026-12-22T06:52:31.249166+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-22T06:52:31.406550+00:00", "event": "decision", "regime_on": false, "targets": {}, "exits": ["BTC/USD"]}
+{"ts": "2026-12-22T06:52:31.406682+00:00", "event": "reason", "symbol": "BTC/USD", "why": "regime off: anchor below its long-term trend"}
+{"ts": "2026-12-22T06:52:31.461729+00:00", "event": "floor_place_failed", "symbol": "BTC/USD", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}", "note": "position is running WITHOUT a resting floor; ratchet loop is the only protection"}
+{"ts": "2026-12-22T06:52:31.462229+00:00", "event": "cycle_done", "equity": 947.58, "positions": 1, "failures": 0}
