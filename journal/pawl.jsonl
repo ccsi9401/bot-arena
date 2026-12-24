@@ -1319,3 +1319,5 @@
 {"ts": "2026-12-23T11:22:14.997302+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
 {"ts": "2026-12-23T18:56:40.428448+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
 {"ts": "2026-12-23T18:56:40.823021+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
+{"ts": "2026-12-24T00:11:40.676823+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-24T00:11:41.733794+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
