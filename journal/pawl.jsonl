@@ -1328,3 +1328,5 @@
 {"ts": "2026-12-24T06:27:37.371045+00:00", "event": "floor_place_failed", "symbol": "BTC/USD", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}", "note": "position is running WITHOUT a resting floor; ratchet loop is the only protection"}
 {"ts": "2026-12-24T06:27:37.434693+00:00", "event": "cycle_done", "equity": 947.58, "positions": 1, "failures": 0}
 {"ts": "2026-12-24T09:00:12.883100+00:00", "event": "cycle_already_done", "date": "2026-12-24", "note": "one daily cycle per UTC day; the retry clock found it done"}
+{"ts": "2026-12-24T11:22:26.142828+00:00", "event": "venue", "name": "Alpaca crypto spot", "floor_mode": "resting_ratchet", "roundtrip_taker": "0.50%"}
+{"ts": "2026-12-24T11:22:26.734835+00:00", "event": "fatal_broker_error", "error": "POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"code\":40010001,\"message\":\"qty must be \\u003e 0\"}"}
