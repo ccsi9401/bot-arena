@@ -1,6 +1,6 @@
 # Bot Arena — live fleet
 
-_As of 2026-12-25T17:15 ET · started 2026-09-24_
+_As of 2026-12-25T20:09 ET · started 2026-09-24_
 
 **Leader: GLIDER**
 
