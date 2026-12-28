@@ -970,5 +970,11 @@
     "equity": 4566.6,
     "cash": 1820.9,
     "note": "nightly scoreboard"
+  },
+  {
+    "ts_et": "2026-12-28T17:15:48.032306-05:00",
+    "equity": 4556.0,
+    "cash": 1820.9,
+    "note": "nightly scoreboard"
   }
 ]
