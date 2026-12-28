@@ -1,0 +1,22 @@
+{
+  "targets_final": {
+    "GLD": 0.2,
+    "IEF": 0.2,
+    "SHY": 0.2
+  },
+  "current_weights": {
+    "GLD": 0.2039,
+    "IEF": 0.1978,
+    "SHY": 0.1986
+  },
+  "cash_target": 0.4,
+  "projected_cash_weight": 0.3997,
+  "sizing_version": 2,
+  "cash_drag_sweep": false,
+  "orders": [],
+  "notes": [],
+  "halts": [],
+  "drawdown_pct": 8.88,
+  "peak_drawdown_pct": 10.93,
+  "_written_et": "2026-12-28T10:45:57.910766-05:00"
+}
