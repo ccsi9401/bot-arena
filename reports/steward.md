@@ -1,7 +1,7 @@
-# STEWARD — 2026-12-28 22:59 ET
+# STEWARD — 2026-12-29 17:45 ET
 
-Equity: $4,559
-SPY shadow: $4,819
+Equity: $4,540
+SPY shadow: $4,802
 Regime: RISK-OFF
 Last cycle: 2026-12-28
 
