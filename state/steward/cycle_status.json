@@ -2,10 +2,10 @@
   "due": false,
   "overdue": false,
   "week_anchor_et": "2026-12-25",
-  "days_since_anchor": 3,
+  "days_since_anchor": 4,
   "last_cycle_date_et": "2026-12-28",
   "last_cycle_run_id": "steward_20261228_1045",
-  "checked_et": "2026-12-28T22:59:22.327637-05:00",
-  "requested_mode": "pulse",
-  "resolved_mode": "pulse"
+  "checked_et": "2026-12-29T10:45:44.648470-05:00",
+  "requested_mode": "catchup",
+  "resolved_mode": "noop"
 }
