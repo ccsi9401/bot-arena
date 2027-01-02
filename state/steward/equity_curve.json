@@ -1312,5 +1312,11 @@
     "equity": 4536.16,
     "cash": 1820.9,
     "note": "nightly pulse"
+  },
+  {
+    "ts_et": "2027-01-01T21:12:16.840095-05:00",
+    "equity": 4536.16,
+    "cash": 1820.9,
+    "note": "nightly pulse"
   }
 ]
